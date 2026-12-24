@@ -1,10 +1,13 @@
+---
+# This page is a template. Edit the text in intro.md and the files in _events/ instead.
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Entheo Temple Game Events</title>
-    <meta name="description" content="A proposal for a recurring games meetup at Entheo Temple, with three potential events exploring limited communication.">
+    <title>{{ site.title }}</title>
+    <meta name="description" content="{{ site.description }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap">
     <style>
@@ -49,7 +52,7 @@
             color: var(--ink);
         }
 
-        .intro .lede {
+        .intro h1 + p {
             margin-top: 0.5rem;
             font-size: 1.05rem;
         }
@@ -133,9 +136,13 @@
             margin-top: 0.6rem;
             font-size: 1rem;
             color: var(--body);
-            white-space: pre-line;
             overflow-wrap: anywhere;
         }
+
+        /* Keep each line break typed in an event's Markdown file */
+        .about p { white-space: pre-line; }
+        .about p + p { margin-top: 1em; }
+        .about a { color: var(--accent); }
 
 
         .intro a { color: var(--accent); }
@@ -151,120 +158,27 @@
     </style>
 </head>
 <body>
-
     <main>
         <section class="intro">
-            <h1>Entheo Temple Game Events</h1>
-            <p class="lede">As discussed in person recently, this is a proposal to our ministers for a new recurring event for Entheo Temple.</p>
-            <p>Three potential events are detailed below, presented like other events on Heylo. They use games the Catterwauls already own as a launchpad for exploring different forms of limited communication. Over time, we'd tune the game selection to suit attending members' interests, as we get to know each other better.</p>
-            <h2>Schedule</h2>
-            <p>Jessy's current work contract ends December 1, so we can't commit to an exact schedule until we know what our next round of employment looks like.</p>
-            <p>For now, we're thinking that alternating monthly between a weeknight and a weekend day would work for the most people. We'll let you know once we're sure that works for us, too.</p>
-            <h2>Player Count</h2>
-            <p>Our space comfortably fits somewhere between 10 and 20 people, and we're open to whatever number in that range you feel is right. <em>Aiming high is fine, since turnout for free meetups usually runs lower than RSVPs, in our experience. 😸</em></p>
-            <p>A few of our games support that many players. For the rest, we'll split into multiple groups as needed.</p>
-            <h2>Naming, and Future Possibilities</h2>
-            <p>Below, we've used the format "<strong>Games: Theme</strong>." We're not sure whether something more specific than "Games" is needed.</p>
-            <p>"Tabletop Games" describes the current focus, as they are a great modern way to bring people together in one place for a variety of gaming, at a low price, especially with a library like ours! 😬</p>
-            <p>But we'd rather not be that restrictive if we can avoid it. We're "omnigamers": we'll play a game in any format if we feel we can learn something from it.</p>
-            <p>For example, we ran a meetup in Virginia built around creating digital versions of board games, that we could all play in the same room. Given enough interest, we'd love to develop our own similar digital game, tailored to the group.</p>
-            <p>Escape room culture also has a lot of crossover with Entheo Temple-goers. (We've played over 260 escape rooms, many of them on enthusiast tours.) Unfortunately, Atlanta is a desert for escape room quality, but if it ever made sense, we could help facilitate a small tour, probably as part of a larger event. The obvious trial run would be Greenville, SC: it features the closest venue with world-class games, and it's on the way to a lot of beautiful wilderness.</p>
-            <h2>Next Steps</h2>
-            <p>We'll get back to you once we know what post-November looks like for us. In the meantime, please let us know if we're on the right track with the potential events below.</p>
-            <p>They're still missing details that real Heylo posts would need (e.g., who can attend, event flow, and food logistics), and we can help fill those in with your guidance later. We're also happy to go through any training needed to make sure we uphold the community's values, as described in the covenant.</p>
-            <p><em><strong>Note:</strong> Each listing below uses box art from one of the event's games as its image. If you'd prefer one image we use for every meetup, Catie would love to create it.</em></p>
-            <p><em><strong>Another Note:</strong> We have an Acworth address, but we're not within the city limits. "Acworth/Kennesaw" seemed like the best descriptor to us, since we're close to where those two meet, in the direction of Woodstock.</em></p>
+{% capture intro %}{% include_relative intro.md %}{% endcapture %}
+{{ intro | markdownify }}
         </section>
-
-        <article class="event" id="silence">
+{% assign events = site.events | sort: "order" %}
+{% for event in events %}
+        <article class="event" id="{{ event.anchor }}">
             <div class="event-head">
-                <img class="cover" src="images/tranquility.jpg" alt="Tranquility box art" loading="lazy">
+                <img class="cover" src="{{ event.image }}" alt="{{ event.image_alt }}" loading="lazy">
                 <div>
-                    <h2 class="event-title">Games: Nonverbal Communication (Acworth/Kennesaw)</h2>
+                    <h2 class="event-title">{{ event.title }}</h2>
                 </div>
             </div>
 
             <p class="section-label">About</p>
-            <div class="about">This is a monthly gathering for anyone who might enjoy connecting with other members via gameplay experiences.
-
-<strong>THIS MONTH'S THEME:</strong>
-The complete removal of words and gestures from communication.
-
-What can we say to each other, when all we have available are the choices we convey via our actions?
-
-<strong>GAMES ON THE TABLE:</strong>
-We'll play at least some of what is listed here. They're all quick to learn, and we'll teach you! No experience is necessary. Feel free to watch the overviews linked below though, if you'd like to preview.
-
-In addition to fitting the theme, all of these are cooperative as well. (That means everyone is on the same team.)
-
-🧙 <a href="https://www.youtube.com/watch?v=qZZQJX1cz64">Magic Maze</a>
-⛏️ <a href="https://www.youtube.com/watch?v=25fLdJPuZRY">Infernal Wagon</a>
-🌊 <a href="https://www.youtube.com/watch?v=UMIXsm06pJ4">Tranquility</a>
-🤖 <a href="https://www.youtube.com/watch?v=Fj3oglzCyOg">Quirky Circuits</a>
-🛰️ <a href="https://www.youtube.com/watch?v=_zfOzOwv4-0">AI Space Puzzle</a>
-⏰ <a href="https://www.youtube.com/watch?v=r4Q1ikRibig">Groundhog Day</a> (yes, based on <a href="https://en.wikipedia.org/wiki/Groundhog_Day_(film)">the classic movie</a>)
-
-We are open to suggestions! We have an extensive library available, but will want at least a week to catch up on the rules before teaching the group. Let's discuss in <strong>Chat</strong> if you know of other good thematic matches for this event.</div>
-        </article>
-
-        <article class="event" id="deciphering-imagery">
-            <div class="event-head">
-                <img class="cover" src="images/mysterium.jpg" alt="Mysterium box art" loading="lazy">
-                <div>
-                    <h2 class="event-title">Games: Communication With Imagery (Acworth/Kennesaw)</h2>
-                </div>
+            <div class="about">
+{{ event.content | markdownify }}
             </div>
-
-            <p class="section-label">About</p>
-            <div class="about">This is a monthly gathering for anyone who might enjoy connecting with other members via gameplay experiences.
-
-<strong>THIS MONTH'S THEME:</strong>
-Exploring the diversity in the ways each of our minds imparts meaning to images.
-
-Most people have the freedom to channel their thoughts using the creative possibilities of their bodies: through speech, movement, or enduring works of art. We will explore complete restrictions of these freedoms, with gameplay structured around communicating ideas using pre-existing surreal artwork.
-
-<strong>GAMES ON THE TABLE:</strong>
-We'll play at least some of what is listed here. They're all quick to learn, and we'll teach you! No experience is necessary. Feel free to watch the overviews linked below though, if you'd like to preview.
-
-All of these are either fully cooperative, or team-based, depending on how many people are playing.
-
-👻 <a href="https://www.youtube.com/watch?v=Bw2Xz9wp4KI">Mysterium</a>
-🎡 <a href="https://www.youtube.com/watch?v=Q2cxlWY4oFg">Mysterium Park</a>
-📖 <a href="https://www.youtube.com/watch?v=pnCICiN9KSA">Obscurio</a>
-🕵️ <a href="https://www.youtube.com/watch?v=-hYyKRBwr7M">Shadows: Amsterdam</a>
-
-We are open to suggestions! We have an extensive library available, but will want at least a week to catch up on the rules before teaching the group. Let's discuss in <strong>Chat</strong> if you know of other good thematic matches for this event.</div>
         </article>
-
-        <article class="event" id="deciphering-language">
-            <div class="event-head">
-                <img class="cover" src="images/first-contact.jpg" alt="First Contact box art" loading="lazy">
-                <div>
-                    <h2 class="event-title">Games: Alien Languages (Acworth/Kennesaw)</h2>
-                </div>
-            </div>
-
-            <p class="section-label">About</p>
-            <div class="about">This is a monthly gathering for anyone who might enjoy connecting with other members via gameplay experiences.
-
-<strong>THIS MONTH'S THEME:</strong>
-Overcoming language barriers, by intentionally building shared understanding.
-
-The games we'll be playing take different approaches to this, each using two groups. In one group, we remain as ourselves: humans who speak English. In the other, we roleplay as members of fictional ancient civilizations, or extraterrestrials.
-
-Some of our exploration will involve "Receptive Multilingualism", where people understand each others' languages, but only speak in their native tongue.
-
-<strong>GAMES ON THE TABLE:</strong>
-We'll play at least some of what is listed here. They're all quick to learn, and we'll teach you! No experience is necessary. Feel free to watch the overviews linked below though, if you'd like to preview.
-
-📜 <a href="https://www.youtube.com/watch?v=z1JWMbmGF-8">Rosetta: The Lost Language</a>
-👽 <a href="https://www.youtube.com/watch?v=pz7N6wv2uck">First Contact</a>
-✨ <a href="https://www.youtube.com/watch?v=nsA7vvqgnps">A Message from the Stars</a>
-
-We are open to suggestions! We have an extensive library available, but will want at least a week to catch up on the rules before teaching the group. Let's discuss in <strong>Chat</strong> if you know of other good thematic matches for this event.</div>
-        </article>
-
+{% endfor %}
     </main>
-
 </body>
 </html>

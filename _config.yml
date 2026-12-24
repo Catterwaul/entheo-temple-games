@@ -1,0 +1,11 @@
+title: Entheo Temple Game Events
+description: A proposal for a recurring games meetup at Entheo Temple, with three potential events exploring limited communication.
+
+markdown: kramdown
+
+collections:
+  events:
+    output: false
+
+exclude:
+  - README.md
