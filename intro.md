@@ -6,15 +6,19 @@ Three potential events are detailed below, presented like other events on Heylo.
 
 ## Schedule
 
-Jessy's current work contract ends December 1, so we can't commit to an exact schedule until we know what our next round of employment looks like.
+For now, we can commit to weekend events.
 
-For now, we're thinking that alternating monthly between a weeknight and a weekend day would work for the most people. We'll let you know once we're sure that works for us, too.
+It may end up making sense to alternate monthly between a weeknight and a weekend day, if that would work best for the most people. Jessy is starting a new job on January 4, and we'll update you when we know if that would work for us as well.
 
 ## Player Count
 
 Our space comfortably fits somewhere between 10 and 20 people, and we're open to whatever number in that range you feel is right. *Aiming high is fine, since turnout for free meetups usually runs lower than RSVPs, in our experience. 😸*
 
 A few of our games support that many players. For the rest, we'll split into multiple groups as needed.
+
+## Location
+
+We're happy to host in our home, but it's not a requirement. If you know of any available spaces, that don't have background noise which would be disruptive, let us know!
 
 ## Naming, and Future Possibilities
 
@@ -26,11 +30,11 @@ But we'd rather not be that restrictive if we can avoid it. We're "omnigamers": 
 
 For example, we ran a meetup in Virginia built around creating digital versions of board games, that we could all play in the same room. Given enough interest, we'd love to develop our own similar digital game, tailored to the group.
 
-Escape room culture also has a lot of crossover with Entheo Temple-goers. (We've played over 260 escape rooms, many of them on enthusiast tours.) Unfortunately, Atlanta is a desert for escape room quality, but if it ever made sense, we could help facilitate a small tour, probably as part of a larger event. The obvious trial run would be Greenville, SC: it features the closest venue with world-class games, and it's on the way to a lot of beautiful wilderness.
+Escape room culture also has a lot of crossover with Entheo Temple-goers. (We've played over 280 escape rooms, many of them on enthusiast tours.) Unfortunately, Atlanta is a desert for escape room quality, but if it ever made sense, we could help facilitate a small tour, probably as part of a larger event. The obvious trial run would be Greenville, SC: it features the closest venue with world-class games, and it's on the way to a lot of beautiful wilderness.
 
 ## Next Steps
 
-We'll get back to you once we know what post-November looks like for us. In the meantime, please let us know if we're on the right track with the potential events below.
+Please let us know if we're on the right track with the potential events below.
 
 They're still missing details that real Heylo posts would need (e.g., who can attend, event flow, and food logistics), and we can help fill those in with your guidance later. We're also happy to go through any training needed to make sure we uphold the community's values, as described in the covenant.
 
